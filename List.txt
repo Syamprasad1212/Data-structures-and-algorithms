@@ -1,0 +1,36 @@
+Fast and Slow Pointer
+Overlapping Intervals
+Prefix Sum
+Sliding Window
+Two Pointers
+Cyclic Sort (Index-Based)
+Reversal of Linked List (In-place)
+Matrix Manipulation
+Breadth First Search (BFS)
+Depth First Search (DFS)
+Backtracking
+Modified Binary Search
+Bitwise XOR
+Top K Elements
+K-way Merge
+Two Heaps
+Monotonic Stack
+Trees
+Dynamic Programming (DP)
+Take / Not Take (0/1 DP)
+Infinite Supply (Unbounded DP)
+Longest Increasing Subsequence (LIS)
+DP on Grids
+DP on Strings
+DP on Stocks
+Partition DP (Matrix Chain Multiplication Pattern)
+Graphs
+Topological Sort
+Union Find (Disjoint Set)
+Graph Algorithms
+Kruskal's Algorithm
+Dijkstra's Algorithm
+Floyd–Warshall Algorithm
+Bellman–Ford Algorithm
+Greedy
+Design Data Structure
